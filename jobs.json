@@ -1,0 +1,119 @@
+{
+ "voice": "Charon",
+ "pronounce": {
+  "FixMyDistrict": "Fix My District"
+ },
+ "tts": [
+  {
+   "section": "05-post-detail",
+   "index": 0,
+   "text": "Opening a post shows the full story: the description, the photo, its status, and exactly where it is on the map. The breadcrumb, the text list of menus at the top of the screen, always shows which screen you're on."
+  },
+  {
+   "section": "09-account",
+   "index": 0,
+   "text": "Everything about you lives under Account: your profile, the Code of Ethics, and donations."
+  },
+  {
+   "section": "13-mobile",
+   "index": 0,
+   "text": "FixMyDistrict works just as well on a smartphone."
+  },
+  {
+   "section": "13-mobile",
+   "index": 2,
+   "text": "Analytics fits your smartphone too, and you can install the app on your home screen."
+  },
+  {
+   "section": "s3-share",
+   "index": 0,
+   "text": "She texts the link to her friend Jordan."
+  },
+  {
+   "section": "s4-dashboard",
+   "index": 0,
+   "text": "She opens Analytics and filters for water problems in Atlanta."
+  },
+  {
+   "section": "s4-dashboard",
+   "index": 1,
+   "text": "Three hundred and sixty-three in the past year: about eleven million dollars in estimated repairs, and more than a hundred and sixty thousand people affected."
+  },
+  {
+   "section": "s4-dashboard",
+   "index": 2,
+   "text": "And it isn't just water. The same map shows burned-out street lamps, rusted bridges and missing stop signs across the area."
+  },
+  {
+   "section": "s4-dashboard",
+   "index": 3,
+   "text": "She shares the water dashboard and emails the link to a local news producer."
+  },
+  {
+   "section": "s5-news",
+   "index": 0,
+   "text": "That evening, the news runs the story, with Maya's video and the numbers from her dashboard."
+  },
+  {
+   "section": "s5-news",
+   "index": 1,
+   "text": "The map shows a hotspot along Ponce de Leon Avenue, and the station asks the city when it will replace the ageing pipes."
+  },
+  {
+   "section": "s6-impact",
+   "index": 0,
+   "text": "The next morning, the city accepts Maya's post and marks it in progress. Maya gets a notification."
+  },
+  {
+   "section": "s7-resolved",
+   "index": 0,
+   "text": "A week later, Maya's post is marked resolved, and everyone who followed it can see the fix."
+  },
+  {
+   "section": "s7-resolved",
+   "index": 1,
+   "text": "One neighbour, one post, backed by real data. That's how FixMyDistrict turns a broken pipe into change."
+  },
+  {
+   "section": "s7-resolved",
+   "index": 2,
+   "text": "FixMyDistrict. Post it, track it, see it fixed."
+  },
+  {
+   "section": "l2-burst",
+   "index": 0,
+   "text": "This morning, the road bursts open in front of her. Atlanta has about thirty water main breaks a month."
+  },
+  {
+   "section": "l5-jordan",
+   "index": 0,
+   "text": "Across town, Jordan turns it into a short video for social media. By evening, it has thousands of views."
+  },
+  {
+   "section": "l6-neighbours",
+   "index": 0,
+   "text": "Neighbours recognise the street, and start adding their own posts."
+  },
+  {
+   "section": "l7-laptop",
+   "index": 0,
+   "text": "That night, Maya wonders: is this a one-off?"
+  },
+  {
+   "section": "l9-crew",
+   "index": 0,
+   "text": "Within days, a city crew is replacing the old pipe."
+  }
+ ],
+ "omni": [
+  {
+   "id": "l3-phone",
+   "prompt": "Photorealistic cinematic video in landscape 16:9, about 8 seconds, natural light, realistic motion, shallow depth of field. No text, no captions, no logos, no brand names. Medium shot on the street from the second reference photo, right after the water main burst: the woman in the first reference photo (same face, curly hair and mustard-yellow rain jacket) takes her smartphone out of her jacket pocket and starts tapping on it, determined. Behind her, slightly out of focus, a powerful column of water keeps gushing up out of the broken asphalt in the middle of the road, the same burst as in the third reference photo, spraying high and flooding the street. The water comes from the cracked pavement, not from a sprinkler or a hose.",
+   "refs": [
+    "refs/maya.jpg",
+    "refs/street-ref.jpg",
+    "refs/burst-ref.jpg"
+   ]
+  }
+ ]
+}
